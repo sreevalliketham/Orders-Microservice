@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BusinessAccesslayer/BusinessAccesslayer.csproj" />
+  <Project Path="../OrderMicroservice.API/OrderMicroservice.API.csproj" />
+  <Project Path="DataAccessLayer.csproj" />
+</Solution>
